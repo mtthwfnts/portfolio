@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Matthew Fuentes, Senior Software Engineer specializing in Java and enterprise applications.">
+    <title>Matthew Fuentes | Senior Software Engineer</title>
+    <link rel="stylesheet" th:href="@{/css/styles.css}" href="/css/styles.css">
+</head>
+<body>
+<header class="site-header">
+    <nav class="navigation container" aria-label="Primary navigation">
+        <a class="brand" href="#home" aria-label="Matthew Fuentes, home">MF</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation-links"><span class="visually-hidden">Toggle navigation</span><span aria-hidden="true">Menu</span></button>
+        <ul class="navigation-links" id="navigation-links">
+            <li><a href="#home">Home</a></li><li><a href="#about">About</a></li>
+            <li><a href="#experience">Experience</a></li><li><a href="#work">Engineering Work</a></li>
+            <li><a href="#skills">Skills</a></li><li><a href="#education">Education</a></li><li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+<main>
+    <section class="hero section" id="home"><div class="container">
+        <p class="eyebrow">Senior Software Engineer</p><h1>Matthew Fuentes</h1>
+        <h2>Building and supporting business-critical enterprise systems.</h2>
+        <p class="hero-summary">Senior Software Engineer with 6+ years of experience delivering enterprise application solutions across Telecommunications Billing and Transportation &amp; Supply Chain domains.</p>
+        <ul class="technology-list" aria-label="Core technologies"><li>Java</li><li>Java EE</li><li>Oracle PL/SQL</li><li>SQL</li><li>Unix/Linux</li></ul>
+        <div class="hero-actions"><a class="button primary" href="#experience">View Experience</a><a class="button secondary" href="#work">View Engineering Work</a></div>
+    </div></section>
+
+    <section class="section" id="about"><div class="container narrow">
+        <p class="eyebrow">About Me</p><h2>Enterprise software engineering grounded in practical delivery.</h2>
+        <p>I'm a Senior Software Engineer with 6+ years of experience in enterprise application development and production support across Telecommunications Billing and Transportation &amp; Supply Chain domains.</p>
+        <p>My experience covers Java EE, Oracle PL/SQL, SQL, Unix/Linux, and Bash/Shell Scripting, with hands-on involvement throughout the full Software Development Life Cycle.</p>
+        <p>I deliver business-critical billing and supply-chain functionality, translate business requirements into technical solutions, and troubleshoot complex application issues in Agile and SAFe environments.</p>
+    </div></section>
+
+    <section class="section section-alt" id="experience"><div class="container">
+        <p class="eyebrow">Career</p><h2>Professional Experience</h2><div class="timeline">
+        <article class="experience-entry">
+            <div class="experience-heading"><div><h3>Senior Software Engineer</h3><p class="company">Accenture, Inc.</p></div><div class="experience-meta"><p>December 2025 – Present</p><p>Transportation &amp; Supply Chain</p></div></div>
+            <ul><li>Develop and enhance enterprise applications supporting transportation and supply-chain operations using Java EE, Oracle PL/SQL, SQL, and Unix/Linux.</li><li>Delivered Ancillary Charge Processing functionality supporting business-defined shipment charging requirements.</li><li>Delivered Bonded Shipment Processing and Tracking enhancements across applicable shipment events.</li><li>Analyze application and data issues through code analysis, SQL investigation, debugging, and root-cause analysis.</li><li>Built MS Workflow automation for production incident acceptance/pass processing and automated daily Microsoft Teams reminders.</li><li>Provide L3 production support, UAT support, production stabilization, and production release support.</li><li>Participate in Agile/SAFe backlog refinement, sprint development, testing, demonstrations, and production releases.</li></ul>
+        </article>
+        <article class="experience-entry">
+            <div class="experience-heading"><div><h3>Software Engineer</h3><p class="company">Accenture, Inc.</p></div><div class="experience-meta"><p>December 2021 – November 2025</p><p>Telecommunications Billing</p></div></div>
+            <ul><li>Designed, developed, and enhanced business-critical enterprise billing components using Java EE, Oracle PL/SQL, SQL, and Unix/Linux.</li><li>Developed Non-Prorated Refund functionality applying full-month charges to eligible terminated services rather than prorated adjustments.</li><li>Designed automated Unreturned Equipment Charge functionality to identify eligible equipment and apply account charges based on billing rules.</li><li>Developed a Java CSV-to-Excel utility for recurring data processing and report generation.</li><li>Translated business and technical requirements into application solutions and conducted design walkthroughs with business users.</li><li>Supported development, UAT defect resolution, deployment, production validation, stabilization, and knowledge transfer.</li><li>Conducted knowledge-transfer sessions for new team members and production support teams.</li></ul>
+        </article>
+        <article class="experience-entry">
+            <div class="experience-heading"><div><h3>Associate Software Engineer</h3><p class="company">Accenture, Inc.</p></div><div class="experience-meta"><p>February 2020 – November 2021</p><p>Telecommunications Billing</p></div></div>
+            <ul><li>Supported integration and deployment of billing system enhancements for telecommunications domain projects.</li><li>Acquired system and functional knowledge through structured knowledge-transfer sessions and hands-on application exposure.</li><li>Assisted in development tasks under supervision while maintaining project quality standards.</li><li>Contributed to requirements analysis and delivery coordination throughout application delivery cycles.</li></ul>
+        </article></div>
+    </div></section>
+
+    <section class="section" id="work"><div class="container">
+        <p class="eyebrow">Case Studies</p><h2>Selected Engineering Work</h2><div class="work-grid">
+        <article class="card"><p class="card-label">Transportation &amp; Supply Chain</p><h3>Ancillary Charge Processing</h3><p>Enterprise functionality supporting business-defined shipment charging requirements.</p><ul class="card-technologies"><li>Java EE</li><li>Oracle PL/SQL</li><li>SQL</li><li>Unix/Linux</li></ul></article>
+        <article class="card"><p class="card-label">Transportation &amp; Supply Chain</p><h3>Bonded Shipment Processing &amp; Tracking</h3><p>Enhancements supporting the processing and tracking of bonded shipments across applicable shipment events.</p><ul class="card-technologies"><li>Java EE</li><li>Oracle PL/SQL</li><li>SQL</li><li>Unix/Linux</li></ul></article>
+        <article class="card"><p class="card-label">Telecommunications Billing</p><h3>Non-Prorated Refund Billing</h3><p>Billing functionality applying full-month charges when eligible services are terminated rather than prorated adjustments.</p><ul class="card-technologies"><li>Java EE</li><li>Oracle PL/SQL</li><li>SQL</li><li>Unix/Linux</li></ul></article>
+        <article class="card"><p class="card-label">Telecommunications Billing</p><h3>Unreturned Equipment Charge Automation</h3><p>Automated billing functionality identifying eligible unreturned equipment and applying appropriate account charges based on billing rules.</p><ul class="card-technologies"><li>Java EE</li><li>Oracle PL/SQL</li><li>SQL</li><li>Unix/Linux</li></ul></article>
+        <article class="card wide"><p class="card-label">Internal Tools</p><h3>Operational Automation</h3><p>Internal automation initiatives designed to reduce repetitive operational activities.</p><dl class="automation-list"><div><dt>MS Workflow</dt><dd>Production incident acceptance/pass automation</dd></div><div><dt>MS Workflow</dt><dd>Automated daily Microsoft Teams reminders</dd></div><div><dt>Java</dt><dd>CSV-to-Excel reporting utility</dd></div></dl></article>
+        </div>
+    </div></section>
+
+    <section class="section section-alt" id="skills"><div class="container">
+        <p class="eyebrow">Capabilities</p><h2>Technical Skills</h2><div class="skills-grid">
+        <article class="card"><h3>Programming &amp; Development</h3><p>Java · Java EE · Oracle PL/SQL · SQL · Bash / Shell Scripting · Object-Oriented Programming</p></article>
+        <article class="card"><h3>Systems &amp; Databases</h3><p>Oracle Database · Unix / Linux · Enterprise Billing Systems · Supply Chain Systems</p></article>
+        <article class="card wide"><h3>Software Engineering</h3><p>Full SDLC · Requirements Analysis · Application Development · Debugging · Root Cause Analysis · L3 Incident &amp; Problem Management · UAT · Production Support · Production Stabilization</p></article>
+        <article class="card"><h3>Tools &amp; Methodologies</h3><p>Git · GitHub Copilot · CI/CD · Agile · Scrum · SAFe · Waterfall</p></article>
+        <article class="card"><h3>Professional Strengths</h3><p>Problem Solving · Analytical Thinking · Technical Communication · Stakeholder Collaboration · Knowledge Transfer · Adaptability · Team Collaboration</p></article>
+        </div>
+    </div></section>
+
+    <section class="section" id="education"><div class="container two-column"><div><p class="eyebrow">Background</p><h2>Education</h2></div><article class="card"><h3>Bachelor of Science in Information Technology</h3><p class="highlight">Cum Laude</p><p>Cavite State University - CCAT Campus</p><p>2015 – 2019</p></article></div></section>
+
+    <section class="section section-alt" id="certifications"><div class="container two-column"><div><p class="eyebrow">Continued Learning</p><h2>Certifications &amp; Training</h2></div><div class="training-list"><article class="card"><h3>FY25 Road to Leadership Lite</h3><p>Accenture</p></article><article class="card"><h3>FY25 Information Security Elite Advocate</h3><p>Accenture</p></article><article class="card"><h3>Agile Foundations Training</h3><p>Accenture</p></article></div></div></section>
+
+    <section class="section contact" id="contact"><div class="container narrow"><p class="eyebrow">Contact</p><h2>Interested in working together?</h2><p>I am open to opportunities involving enterprise application development, Java backend engineering, and software engineering roles.</p><a class="button primary" href="mailto:matyuufuentes@gmail.com">Email Matthew</a></div></section>
+</main>
+<footer class="site-footer"><div class="container"><p>© <span id="current-year">2026</span> Matthew Fuentes. Built with Java 17 &amp; Spring Boot.</p><a href="#home">Back to top</a></div></footer>
+<script th:src="@{/js/main.js}" src="/js/main.js"></script>
+</body>
+</html>
